@@ -4,6 +4,13 @@ title: Book a Tour
 permalink: /book/
 ---
 
+<div id="pausedTourNotice" hidden role="status" style="padding:1rem;border:1px solid #e2b96b;border-radius:12px;background:#fff8e7;color:#533e13;">
+  <strong>This excursion is temporarily unavailable.</strong>
+  <p>We are not accepting reservations for this tour at the moment.</p>
+  <a class="btn" href="{{ '/tours/' | relative_url }}">Explore available tours</a>
+  <a href="{{ '/book/' | relative_url }}">Book a different tour</a>
+</div>
+
 <form action="https://formspree.io/f/mananaqj" method="POST" id="bookingForm" class="booking-form">
 
   <div class="field-row">
@@ -27,7 +34,15 @@ permalink: /book/
       <option value="">Choose a tour…</option>
       <option value="Whale Watching">Whale Watching</option>
       <option value="El Limon Waterfall">El Limón Waterfall</option>
+      {% if site.data.tour_availability.treasure_hunt == true %}
       <option value="Treasure Hunt">Treasure Hunt Tour</option>
+      {% endif %}
+      {% if site.data.tour_availability.kayak == true %}
+      <option value="Kayak Los Haitises">Kayak Los Haitises</option>
+      {% endif %}
+      {% if site.data.tour_availability.snorkeling == true %}
+      <option value="Sailing &amp; Snorkeling">Sailing &amp; Snorkeling</option>
+      {% endif %}
       <option value="Eco-Buggies">Eco-Buggies & Beach Adventure</option>
       <option value="Caves & Boating">Caves & Boating</option>
       <option value="Other">Other / Custom</option>
@@ -64,6 +79,31 @@ permalink: /book/
   const wa = (text) => `https://wa.me/15046572553?text=${encodeURIComponent(text)}`; // put your WhatsApp #
   const f = document.getElementById('bookingForm');
   const link = document.getElementById('waLink');
+  const availability = {{ site.data.tour_availability | jsonify }};
+  const requestedTour = (new URLSearchParams(location.search).get('tour') || '').toLowerCase();
+  const normalize = value => String(value || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  function isPaused(value) {
+    const key = normalize(value);
+    return (availability.kayak !== true && /kayak/.test(key)) ||
+      (availability.treasure_hunt !== true && /treasure|pirate/.test(key)) ||
+      (availability.snorkeling !== true && /snorkel|sailing/.test(key));
+  }
+  const pausedRequest = isPaused(requestedTour);
+  if (pausedRequest) {
+    document.getElementById('pausedTourNotice').hidden = false;
+    f.hidden = true;
+    f.style.display = 'none';
+    link.closest('p').hidden = true;
+  }
+  f.addEventListener('submit', event => {
+    if (pausedRequest || isPaused(document.getElementById('tour').value)) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }
+  }, true);
+  link.addEventListener('click', event => {
+    if (pausedRequest || isPaused(document.getElementById('tour').value)) event.preventDefault();
+  });
 
   const buildMsg = () => {
     const d = new FormData(f);
@@ -97,8 +137,12 @@ input,select,textarea{background:#0f172a;border:1px solid #1f2a3a;border-radius:
     "Whale Watching": "https://buy.stripe.com/XXXXwhale",
     "El Limón Waterfall": "https://buy.stripe.com/XXXXlimon",
     "Caves & Boating": "https://buy.stripe.com/XXXXcaves",
+    {% if site.data.tour_availability.treasure_hunt == true %}
     "Treasure Hunt (Family)": "https://buy.stripe.com/XXXXtreasure",
-    "Snorkeling Cayo Vigía": "https://buy.stripe.com/XXXXsnorkel"
+    {% endif %}
+    {% if site.data.tour_availability.snorkeling == true %}
+    "Snorkeling Cayo Vigía": "https://buy.stripe.com/XXXXsnorkel",
+    {% endif %}
   };
 
   f.addEventListener('submit', (e) => {

@@ -7,6 +7,8 @@ keywords: "pirate treasure hunt samana, adventure tour dominican republic, islan
 image: /assets/images/pirate-hero.jpg
 ---
 
+{% if site.data.tour_availability.treasure_hunt == true %}
+
 <style>
 .parchment-opening{
   width:100%;
@@ -276,3 +278,7 @@ image: /assets/images/pirate-hero.jpg
 
   </div>
 </section>
+
+{% else %}
+{% include tour-paused.html %}
+{% endif %}

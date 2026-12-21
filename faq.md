@@ -1,6 +1,8 @@
 ---
 title: FAQ & Safety
 ---
+
+{% if site.data.tour_availability.treasure_hunt == true %}
 <script type="application/ld+json">
 {
 "@context": "https://schema.org",
@@ -47,3 +49,7 @@ title: FAQ & Safety
 - **Head diving?** Not in restricted reef/shallow areas.
 - **What to bring?** Swimwear, towel, sunscreen, camera.
 - **Weather policy?** We may reschedule or refund depending on conditions.
+
+{% else %}
+<p>Our Pirate Treasure Hunt is temporarily unavailable. For current excursions, see our <a href="{{ '/tours/' | relative_url }}">available tours</a>.</p>
+{% endif %}

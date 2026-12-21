@@ -7,6 +7,8 @@ keywords: "Snorkeling samana, sailing in the Caribbean, snorkeling tour samana b
 image: /assets/images/snorkeling-hero.jpg
 ---
 
+{% if site.data.tour_availability.snorkeling == true %}
+
 <style>
   .tour-gallery-grid figure {
     background: #111827;
@@ -236,3 +238,7 @@ image: /assets/images/snorkeling-hero.jpg
     <a class="btn" href="{{ '/book?tour=snorkeling-samana' | relative_url }}">Book Snorkeling Tour</a>
   </div>
 </section>
+
+{% else %}
+{% include tour-paused.html %}
+{% endif %}

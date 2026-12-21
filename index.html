@@ -2,19 +2,19 @@
 layout: default
 title: "EcoSamana Adventures — Whale Watching & Eco Tours"
 permalink: /
-description: "EcoSamana Adventures offers whale watching, El Limón waterfall tours, pirate treasure hunts, snorkeling, and family-friendly eco experiences in Santa Bárbara de Samaná, Dominican Republic."
+description: "EcoSamana Adventures offers whale watching, El Limón waterfall tours, and family-friendly eco experiences in Santa Bárbara de Samaná, Dominican Republic."
 ---
 
 <section class="hero hero-curves">
   
   <div class="container hero-inner">
-    <p class="eyebrow">Local Tour Operator · Whale Watching in Samaná · Waterfalls · Snorkeling</p>
+    <p class="eyebrow">Local Tour Operator · Whale Watching in Samaná · Waterfalls · Island Adventures</p>
 
     <h1>Whale Watching in Samaná + Eco Tours in the Dominican Republic</h1>
 
     <p class="lead">
       EcoSamana Adventures is a local tour operator based in Santa Bárbara de Samaná, offering
-      humpback whale watching, El Limón waterfall tours, snorkeling, and family-friendly adventures —
+      humpback whale watching, El Limón waterfall tours, and family-friendly adventures —
       guided by locals who know the bay, the trails, and the hidden beaches.
     </p>
 
@@ -68,7 +68,7 @@ description: "EcoSamana Adventures offers whale watching, El Limón waterfall to
 
   <p class="trust-note">
     EcoSamana Adventures is a small local eco-tour company based in Samaná Bay, offering
-    whale watching, waterfalls, snorkeling, and nature excursions in the Dominican Republic.
+    whale watching, waterfalls, and nature excursions in the Dominican Republic.
   </p>
 </section>
 
@@ -158,6 +158,7 @@ View Tour
     </div>
 
     <!-- Treasure Hunt -->
+{% if site.data.tour_availability.treasure_hunt == true %}
     <div class="tour-card">
       <a href="{{ '/treasure-hunt/' | relative_url }}">
         <img src="{{ '/assets/images/sunkenPirateship2.jpg' | relative_url }}" alt="Treasure Hunt Tour">
@@ -165,6 +166,7 @@ View Tour
         <p>Family-friendly snorkeling and beach treasure adventure.</p>
       </a>
     </div>
+{% endif %}
 
     <!-- Eco-Buggies -->
     <div class="tour-card">

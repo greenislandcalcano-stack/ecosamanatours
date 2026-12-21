@@ -2,10 +2,10 @@
 layout: page
 title: "Tours & Excursions in Samaná"
 permalink: /tours/
-description: "Explore EcoSamana Adventures' guided excursions in Samaná, from whale watching and Los Haitises to El Limón Waterfall, snorkeling, and island adventures."
+description: "Explore EcoSamana Adventures' guided excursions in Samaná, from whale watching and Los Haitises to El Limón Waterfall and island adventures."
 ---
 
-<section class="container" aria-label="EcoSamana excursions">
+<section class="container" aria-label="Available EcoSamana excursions">
   <div class="card-grid compact mt-2">
     <div class="tour-card">
       <a href="{{ '/haitises-half-day-sanchez.html' | relative_url }}">
@@ -21,6 +21,7 @@ description: "Explore EcoSamana Adventures' guided excursions in Samaná, from w
         <p>Horseback riding, guided hiking and waterfall time.</p>
       </a>
     </div>
+{% if site.data.tour_availability.kayak == true %}
     <div class="tour-card">
       <a href="{{ '/kayak-los-haitises/' | relative_url }}">
         <img src="{{ '/assets/images/kayak-los-haitises.jpg' | relative_url }}" alt="Kayak Los Haitises" loading="lazy">
@@ -28,6 +29,8 @@ description: "Explore EcoSamana Adventures' guided excursions in Samaná, from w
         <p>Paddle through mangrove channels and limestone landscapes.</p>
       </a>
     </div>
+{% endif %}
+{% if site.data.tour_availability.treasure_hunt == true %}
     <div class="tour-card">
       <a href="{{ '/treasure-hunt/' | relative_url }}">
         <img src="{{ '/assets/images/sunkenPirateship2.jpg' | relative_url }}" alt="Treasure Hunt &amp; Snorkeling" loading="lazy">
@@ -35,6 +38,7 @@ description: "Explore EcoSamana Adventures' guided excursions in Samaná, from w
         <p>Explore hidden coves and enjoy a family-friendly adventure.</p>
       </a>
     </div>
+{% endif %}
     <div class="tour-card">
       <a href="{{ '/cayo-levantado.html' | relative_url }}">
         <img src="{{ '/assets/images/cayo-levantado-beach.jpg' | relative_url }}" alt="Cayo Levantado Day Pass" loading="lazy">
@@ -63,6 +67,7 @@ description: "Explore EcoSamana Adventures' guided excursions in Samaná, from w
         <p>Explore mangroves, caves and tropical waterways.</p>
       </a>
     </div>
+{% if site.data.tour_availability.snorkeling == true %}
     <div class="tour-card">
       <a href="{{ '/snorkeling-cayo-vigia/' | relative_url }}">
         <img src="{{ '/assets/images/vigia-snorkeling-01.jpg' | relative_url }}" alt="Sailing &amp; Snorkeling" loading="lazy">
@@ -70,5 +75,6 @@ description: "Explore EcoSamana Adventures' guided excursions in Samaná, from w
         <p>Enjoy Samaná Bay and its snorkeling spots.</p>
       </a>
     </div>
+{% endif %}
   </div>
 </section>

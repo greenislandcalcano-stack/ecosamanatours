@@ -1,0 +1,4 @@
+# Set each tour to true only after the equipment is ready and operations confirm.
+kayak: false
+treasure_hunt: false
+snorkeling: false

@@ -192,9 +192,11 @@ document.addEventListener("DOMContentLoaded", function () {
       allow="autoplay; encrypted-media; gyroscope; picture-in-picture"
       allowfullscreen>
     </iframe>
+{% if site.data.tour_availability.kayak == true %}
 <a href="/kayak-los-haitises/">
 Kayak Tour in Los Haitises
 </a>
+{% endif %}
     <div class="video-overlay">
       <h1>Things To Do in Samaná</h1>
       <p>Waterfalls, whales, snorkeling, and unforgettable adventures with EcoSamana.</p>
@@ -322,7 +324,11 @@ Kayak Tour in Los Haitises
         <h2>5. Go Snorkeling</h2>
 
         <div class="hero-ctas">
-          <a class="btn" href="/snorkeling-cayo-vigia/">Book Snorkeling Tour</a>
+          {% if site.data.tour_availability.snorkeling == true %}
+<a class="btn" href="/snorkeling-cayo-vigia/">Book Snorkeling Tour</a>
+{% else %}
+<p><strong>EcoSamana snorkeling tours are temporarily unavailable.</strong></p>
+{% endif %}
         </div>
       </section>
 

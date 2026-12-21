@@ -259,7 +259,11 @@ image: /assets/images/boat-ride-river.jpeg
 
       <figure>
         <img src="/assets/images/kayaking-haitises-group.jpg" alt="Guests boarding yellow kayaks in Los Haitises">
+        {% if site.data.tour_availability.kayak == true %}
         <figcaption>Optional kayaking adventure</figcaption>
+        {% else %}
+        <figcaption>Kayaking in Los Haitises (activity temporarily unavailable)</figcaption>
+        {% endif %}
       </figure>
 
       <figure>

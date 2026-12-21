@@ -5,6 +5,8 @@ permalink: /kayak-los-haitises/
 description: Kayak through the mangroves of Los Haitises National Park with EcoSamana Adventures. A peaceful eco-adventure with caves, birds, nature, and family-friendly exploration.
 ---
 
+{% if site.data.tour_availability.kayak == true %}
+
 <section class="hero hero-curves kayak-hero">
 
   <div class="hero__overlay"></div>
@@ -370,3 +372,8 @@ EcoSamana Adventures offers one of the most peaceful and immersive kayak tours i
   color: #1f6f46;
 }
 </style>
+
+{% else %}
+<h1 class="center">Kayak Tour in Los Haitises</h1>
+{% include tour-paused.html %}
+{% endif %}

@@ -24,13 +24,19 @@
         <div class="dropdown-content">
           <a href="/haitises-half-day-sanchez.html">Half-Day Los Haitises (Sánchez)</a>
           <a href="{{ '/waterfalls/' | relative_url }}">El Limón Waterfall</a>
+{% if site.data.tour_availability.kayak == true %}
           <a href="{{ '/kayak-los-haitises/' | relative_url }}">Kayak Los Haitises</a>
+{% endif %}
+{% if site.data.tour_availability.treasure_hunt == true %}
           <a href="{{ '/treasure-hunt/' | relative_url }}">Treasure Hunt &amp; Snorkeling</a>
+{% endif %}
           <a href="{{ '/cayo-levantado.html' | relative_url }}">Cayo Levantado</a>
           <a href="{{ '/whale-watching/' | relative_url }}">Whale Watching</a>
           <a href="{{ '/eco-buggies.html' | relative_url }}">Eco-Buggies &amp; Beach Adventure</a>
           <a href="{{ '/caves-and-boating.html' | relative_url }}">Los Haitises Caves &amp; Boating Tour</a>
+{% if site.data.tour_availability.snorkeling == true %}
         <a href="{{ '/snorkeling-cayo-vigia/' | relative_url }}">Sailing &amp; Snorkeling</a>
+{% endif %}
         </div>
       </div>
 

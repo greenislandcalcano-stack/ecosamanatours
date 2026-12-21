@@ -182,7 +182,11 @@ description: "Discover the top 10 things to do in Samaná, Dominican Republic: w
         Snorkeling can be combined with boat tours, beach escapes or private
         family experiences.
       </p>
-      <a href="/snorkeling-samana.html" class="text-link">View Snorkeling Tour →</a>
+      {% if site.data.tour_availability.snorkeling == true %}
+<a href="/snorkeling-samana.html" class="text-link">View Snorkeling Tour →</a>
+{% else %}
+<p><strong>EcoSamana snorkeling tours are temporarily unavailable.</strong></p>
+{% endif %}
     </div>
   </article>
 
