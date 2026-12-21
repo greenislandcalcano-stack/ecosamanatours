@@ -33,7 +33,7 @@ description: "Discover the best things to do in Saman√°: whale watching, El Lim√
   </div>
 </section>
 
-<section class="samana-history-section">
+<section id="history" class="samana-history-section">
   <div class="history-overlay"></div>
 
   <div class="container">
@@ -322,7 +322,7 @@ Kayak Tour in Los Haitises
         <h2>5. Go Snorkeling</h2>
 
         <div class="hero-ctas">
-          <a class="btn" href="/snorkeling-samana/">Book Snorkeling Tour</a>
+          <a class="btn" href="/snorkeling-cayo-vigia/">Book Snorkeling Tour</a>
         </div>
       </section>
 
