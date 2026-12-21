@@ -45,6 +45,7 @@ permalink: /book/
       {% endif %}
       <option value="Eco-Buggies">Eco-Buggies & Beach Adventure</option>
       <option value="Caves & Boating">Caves & Boating</option>
+      <option value="Laguna de Cristal">Laguna de Cristal</option>
       <option value="Other">Other / Custom</option>
     </select>
   </div>
@@ -52,6 +53,7 @@ permalink: /book/
   <div class="field-row">
     <label for="date">Preferred date</label>
     <input type="date" id="date" name="date">
+    <small id="cristalDateHint" hidden>Laguna de Cristal departs Monday, Wednesday and Friday at 9:00 AM from Sánchez pier. US$75 per person; children under 10 US$37.50. Please include children’s ages in the additional details.</small>
   </div>
 
   <div class="field-row">
@@ -88,6 +90,20 @@ permalink: /book/
       (availability.treasure_hunt !== true && /treasure|pirate/.test(key)) ||
       (availability.snorkeling !== true && /snorkel|sailing/.test(key));
   }
+  const tourInput = document.getElementById('tour');
+  const dateInput = document.getElementById('date');
+  const cristalHint = document.getElementById('cristalDateHint');
+  if (requestedTour === 'laguna-de-cristal') tourInput.value = 'Laguna de Cristal';
+  function checkCristalDate() {
+    const cristal = tourInput.value === 'Laguna de Cristal';
+    cristalHint.hidden = !cristal;
+    dateInput.required = cristal;
+    const day = dateInput.value ? new Date(dateInput.value + 'T12:00:00Z').getUTCDay() : -1;
+    dateInput.setCustomValidity(cristal && dateInput.value && ![1,3,5].includes(day) ? 'Please choose Monday, Wednesday or Friday.' : '');
+  }
+  tourInput.addEventListener('change', checkCristalDate);
+  dateInput.addEventListener('input', checkCristalDate);
+  checkCristalDate();
   const pausedRequest = isPaused(requestedTour);
   if (pausedRequest) {
     document.getElementById('pausedTourNotice').hidden = false;
@@ -110,14 +126,13 @@ permalink: /book/
     return `Booking request:
 Tour: ${d.get('tour')}
 Date: ${d.get('date')} ${d.get('time')||''}
-People: ${d.get('adults')} adults, ${d.get('children')} children
-Name: ${d.get('name')} | Email: ${d.get('email')} | Phone: ${d.get('phone')}
-Pickup: ${d.get('pickup')}
-Notes: ${d.get('notes')||'-'}`;
+People: ${d.get('people')}
+Name: ${d.get('name')} | Email: ${d.get('email')} | Phone: ${d.get('whatsapp')}
+Notes: ${d.get('message')||'-'}`;
   };
 
   f.addEventListener('input', () => link.href = wa(buildMsg()));
-  link.href = wa('Hi! I want to book a tour with Eco-Samaná Adventures.');
+  link.href = requestedTour === 'laguna-de-cristal' ? wa(buildMsg()) : wa('Hi! I want to book a tour with Eco-Samaná Adventures.');
 </script>
 
 <style>
