@@ -88,7 +88,8 @@ permalink: /book/
     const key = normalize(value);
     return (availability.kayak !== true && /kayak/.test(key)) ||
       (availability.treasure_hunt !== true && /treasure|pirate/.test(key)) ||
-      (availability.snorkeling !== true && /snorkel|sailing/.test(key));
+      (availability.snorkeling !== true && /snorkel|sailing/.test(key)) ||
+      (availability.cayo_levantado !== true && /cayo-levantado|^cayo$|bacardi-island/.test(key));
   }
   const tourInput = document.getElementById('tour');
   const dateInput = document.getElementById('date');
