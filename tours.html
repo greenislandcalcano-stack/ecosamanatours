@@ -47,6 +47,7 @@ description: "Explore EcoSamana Adventures' guided excursions in Samaná, from w
       </a>
     </div>
 {% endif %}
+{% if site.data.tour_availability.cayo_levantado == true %}
     <div class="tour-card">
       <a href="{{ '/cayo-levantado.html' | relative_url }}">
         <img src="{{ '/assets/images/cayo-levantado-beach.jpg' | relative_url }}" alt="Cayo Levantado Day Pass" loading="lazy">
@@ -54,6 +55,7 @@ description: "Explore EcoSamana Adventures' guided excursions in Samaná, from w
         <p>An island escape in Samaná Bay.</p>
       </a>
     </div>
+{% endif %}
     <div class="tour-card">
       <a href="{{ '/whale-watching/' | relative_url }}">
         <img src="{{ '/assets/images/whalesplash.jpg' | relative_url }}" alt="Whale Watching" loading="lazy">
