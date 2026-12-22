@@ -1,0 +1,131 @@
+---
+layout: null
+title: "EcoSamana Scenic Transfer — Los Haitises"
+permalink: /scenic-transfer/
+description: "A proposed private journey from Las Terrenas to Punta Cana through Los Haitises National Park."
+sitemap: false
+scenic_transfer_enabled: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | EcoSamana Adventures</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  {% unless page.scenic_transfer_enabled == true %}
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  {% endunless %}
+  <link rel="stylesheet" href="{{ '/assets/css/ecosamana-clean.css' | relative_url }}">
+  <style>
+    .scenic{--forest:#063b3f;--leaf:#196948;--paper:#fff;max-width:1200px;margin:auto;padding:0 20px 48px;color:var(--forest)}
+    .scenic-header{max-width:1200px;margin:auto;padding:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .scenic-header a{color:var(--forest);text-decoration:none;font-weight:700}
+    .scenic-header .brand{font-size:1.15rem}
+    .scenic-back{font-size:.92rem}
+    .scenic-status{padding:16px 22px;margin:0 0 16px;border:1px solid #d9bd78;border-radius:14px;background:#fff3cf;color:#503a12;line-height:1.5}
+    .scenic-hero{border-radius:24px;overflow:hidden;display:grid;align-items:end;min-height:470px;background:linear-gradient(90deg,rgba(6,40,36,.9),rgba(6,40,36,.48) 65%,rgba(6,40,36,.18)),url('{{ '/assets/images/haitises-cays.jpg' | relative_url }}') center/cover no-repeat;color:white}
+    .scenic-hero-inner{max-width:780px;padding:clamp(24px,6vw,68px)}
+    .scenic-kicker{text-transform:uppercase;letter-spacing:.13em;font-size:.83rem;font-weight:700;color:#e0f1af;margin:0 0 12px}
+    .scenic-hero h1{color:white;font-size:clamp(2.35rem,5.5vw,4.4rem);line-height:1.05;letter-spacing:-.04em;margin:0 0 20px}
+    .scenic-hero .scenic-lead{font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.55;color:white;max-width:610px;margin:0}
+    .scenic-route{margin:-1px 0 30px;padding:20px 24px;background:#e5f5e8;border-radius:0 0 18px 18px;font-weight:700;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;text-align:center}
+    .scenic-route span[aria-hidden]{color:#42805b}
+    .scenic-section{padding:36px 0}
+    .scenic-section h2{font-size:clamp(1.6rem,3vw,2.35rem);line-height:1.15;margin:0 0 16px;color:var(--forest)}
+    .scenic-section h3{line-height:1.3;color:var(--forest);margin:0 0 8px}
+    .scenic-intro{max-width:790px;margin:0;font-size:1.12rem}
+    .scenic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .scenic-photo{margin:0;border-radius:18px;overflow:hidden;background:white;box-shadow:0 10px 26px #063b3f15}
+    .scenic-photo img{display:block;width:100%;height:230px;object-fit:cover}
+    .scenic-photo figcaption{padding:13px 16px;font-weight:600}
+    .scenic-columns{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:start}
+    .scenic-steps{list-style:none;padding:0;margin:0;counter-reset:scenic-step}
+    .scenic-steps li{position:relative;counter-increment:scenic-step;padding:0 0 26px 62px;margin:0}
+    .scenic-steps li::before{content:counter(scenic-step);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:#196948;color:white;display:grid;place-items:center;font-weight:700}
+    .scenic-steps li:not(:last-child)::after{content:"";position:absolute;left:20px;top:46px;bottom:6px;border-left:2px solid #b5dfbf}
+    .scenic-steps p{margin:0}
+    .scenic-panel{background:white;border:1px solid #d7e7db;border-radius:20px;padding:26px;box-shadow:0 10px 30px #063b3f0b}
+    .scenic-panel ul{padding-left:20px;margin:12px 0 0}
+    .scenic-panel li{margin-bottom:10px}
+    .scenic-note{font-size:.95rem;color:#365652;margin:14px 0 0}
+    .scenic-end{background:#063b3f;color:white;border-radius:20px;padding:clamp(24px,4vw,42px);text-align:center}
+    .scenic-end h2{color:white;margin:0 0 12px}
+    .scenic-end p{color:#e6f1e9;max-width:720px;margin:0 auto 16px}
+    .scenic-end .scenic-disabled{display:inline-block;padding:12px 22px;border-radius:99px;background:#d4e3db;color:#234640;font-weight:700}
+    .scenic-end .scenic-button{display:inline-block;padding:12px 22px;border-radius:99px;background:#f3d782;color:#063b3f;font-weight:700;text-decoration:none}
+    .scenic-footer{text-align:center;font-size:.92rem;color:#365652;padding:30px 16px}
+    @media(max-width:740px){.scenic-grid,.scenic-columns{grid-template-columns:1fr}.scenic-hero{min-height:365px}.scenic-photo img{height:240px}.scenic-route{justify-content:flex-start;text-align:left}.scenic-section{padding:24px 0}.scenic{padding:0 14px 30px}.scenic-header{padding:15px 14px}.scenic-panel{padding:20px}}
+  </style>
+</head>
+<body>
+  <header class="scenic-header">
+    <a class="brand" href="{{ '/' | relative_url }}">EcoSamana Adventures 🌿</a>
+    <a class="scenic-back" href="{{ '/' | relative_url }}">Back to EcoSamana</a>
+  </header>
+  <main class="scenic">
+    {% unless page.scenic_transfer_enabled == true %}
+    <div class="scenic-status" role="status"><strong>Coming soon — concept preview.</strong> This experience is in development. Bookings, payments and confirmed departures are not available yet.</div>
+    {% endunless %}
+    <section class="scenic-hero" aria-labelledby="scenic-title">
+      <div class="scenic-hero-inner">
+        <p class="scenic-kicker">A private journey by land &amp; sea</p>
+        <h1 id="scenic-title">EcoSamana<br>Scenic Transfer</h1>
+        <p class="scenic-lead">Turn your next hotel transfer into a private adventure through Los Haitises National Park, from the Samaná Peninsula to Punta Cana.</p>
+      </div>
+    </section>
+    <div class="scenic-route" aria-label="Proposed route">
+      <span>Las Terrenas</span><span aria-hidden="true">→</span><span>Sánchez</span><span aria-hidden="true">→</span><span>Los Haitises</span><span aria-hidden="true">→</span><span>Sabana de la Mar</span><span aria-hidden="true">→</span><span>Punta Cana</span>
+    </div>
+    <section class="scenic-section">
+      <h2>Two destinations. One extraordinary journey.</h2>
+      <p class="scenic-intro">Instead of spending your travel day only on the road, make it part of your Dominican Republic adventure. The proposed experience combines hotel-to-hotel transportation with a private boat excursion through mangrove forests, limestone islands and caves, without returning to your original hotel.</p>
+    </section>
+    <section class="scenic-grid" aria-label="Los Haitises highlights">
+      <figure class="scenic-photo"><img src="{{ '/assets/images/boat-ride-river.jpeg' | relative_url }}" alt="Boat navigating a mangrove channel in Los Haitises" loading="lazy"><figcaption>Mangrove waterways</figcaption></figure>
+      <figure class="scenic-photo"><img src="{{ '/assets/images/haitises-small-cay.jpeg' | relative_url }}" alt="Limestone cay rising above the waters of Los Haitises" loading="lazy"><figcaption>Iconic limestone islands</figcaption></figure>
+      <figure class="scenic-photo"><img src="{{ '/assets/images/heart-cave-haitises.jpeg' | relative_url }}" alt="Natural rock cave entrance in Los Haitises" loading="lazy"><figcaption>Caves and Taíno heritage</figcaption></figure>
+    </section>
+    <section class="scenic-section scenic-columns">
+      <div>
+        <h2>Proposed itinerary</h2>
+        <ol class="scenic-steps">
+          <li><h3>Hotel pickup in Las Terrenas</h3><p>Private road transfer after checkout to the departure point in Sánchez.</p></li>
+          <li><h3>Board your private boat</h3><p>Meet your crew and guide, with luggage arrangements coordinated before departure.</p></li>
+          <li><h3>Discover Los Haitises</h3><p>Explore selected mangrove channels, limestone formations and permitted cave stops, depending on conditions.</p></li>
+          <li><h3>Disembark in Sabana de la Mar</h3><p>Meet your onward driver at the agreed landing point and transfer your luggage.</p></li>
+          <li><h3>Continue to your next hotel</h3><p>Private road transfer to the Punta Cana area, including Bávaro or Uvero Alto by arrangement.</p></li>
+        </ol>
+      </div>
+      <aside class="scenic-panel">
+        <h2>Planned service</h2>
+        <ul>
+          <li>Private transportation on both road sections.</li>
+          <li>Exclusive boat for your party.</li>
+          <li>Local guide and coordinated crew.</li>
+          <li>Park admission and agreed tour stops.</li>
+          <li>Coordinated luggage handling.</li>
+          <li>Hotel drop-off at the final destination.</li>
+        </ul>
+        <p class="scenic-note">Final inclusions, meal arrangements, passenger and luggage capacity, departure times, insurance and contingency plans will be confirmed before this service opens.</p>
+      </aside>
+    </section>
+    <section class="scenic-section">
+      <h2>Designed around your next destination</h2>
+      <p class="scenic-intro">A private, custom journey for couples and small parties changing hotels. A reverse route from Punta Cana to the Samaná Peninsula may also be developed, subject to operational confirmation. The final quotation will depend on the party size, hotel locations and agreed services.</p>
+    </section>
+    <section class="scenic-end" aria-labelledby="availability-title">
+      {% if page.scenic_transfer_enabled == true %}
+      <h2 id="availability-title">Plan your private journey</h2>
+      <p>Request a tailored quotation. All departures require confirmation of transport, boat, guide and weather conditions before payment.</p>
+      <a class="scenic-button" href="https://wa.me/15046572553?text=Hello%20EcoSamana%21%20I%27d%20like%20a%20Scenic%20Transfer%20quotation." target="_blank" rel="noopener">Request a quotation</a>
+      {% else %}
+      <h2 id="availability-title">Coming soon</h2>
+      <p>We are coordinating transport partners, boat services and guides. Final rates and schedules have not yet been approved.</p>
+      <span class="scenic-disabled">Reservations not available</span>
+      {% endif %}
+    </section>
+  </main>
+  <footer class="scenic-footer">EcoSamana Adventures · Samaná, Dominican Republic</footer>
+</body>
+</html>
