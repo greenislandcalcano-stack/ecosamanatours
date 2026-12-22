@@ -4,7 +4,7 @@ title: "Laguna de Cristal – Crystal Lagoon & Barracote River Adventure"
 permalink: /laguna-de-cristal/
 description: "Explore Sánchez Bay and the Barracote River delta by boat, walk through Cristal and swim in a natural limestone cenote near Los Haitises National Park."
 keywords: "laguna de cristal, crystal lagoon sanchez, natural cenote, cenote los haitises, limestone karst, barracote river delta, ecotourism sanchez samana"
-image: /assets/images/cristal/river-boat.webp
+image: /assets/images/cristal/laguna-cristal-view.webp
 ---
 
 <section class="tour-hero">
@@ -42,10 +42,14 @@ image: /assets/images/cristal/river-boat.webp
         the community and local farmers in the buffer zone of Los Haitises, and learn
         about their connection to the land and rural life.
       </p>
-      <section class="cristal-feature" aria-label="Illustrative nature photograph">
+      <section class="cristal-feature cristal-real" aria-label="Laguna de Cristal and Barracote River photographs">
         <figure>
-          <img src="{{ '/assets/images/cristal/river-boat.webp' | relative_url }}" alt="A small boat traveling along a forest-lined waterway" decoding="async" fetchpriority="high">
-          <figcaption>Exploring waterways by small boat <small>Illustrative photo · Mikegles / Pexels</small></figcaption>
+          <img src="{{ '/assets/images/cristal/laguna-cristal-view.webp' | relative_url }}" alt="The green-blue waters of Laguna de Cristal surrounded by trees" width="373" height="262" decoding="async" fetchpriority="high">
+          <figcaption>Laguna de Cristal · Natural freshwater cenote</figcaption>
+        </figure>
+        <figure>
+          <img src="{{ '/assets/images/cristal/barracote-navigation.webp' | relative_url }}" alt="Small boats navigating the Barracote River" width="367" height="248" loading="lazy" decoding="async">
+          <figcaption>Navigating the Barracote River</figcaption>
         </figure>
       </section>
       <h2>A Natural Cenote of Los Haitises</h2>
@@ -61,6 +65,16 @@ image: /assets/images/cristal/river-boat.webp
         are subject to local guidance, water conditions and each guest’s swimming ability.
       </p>
       <p class="cristal-photo-note">Geological reference: <a href="https://sgn.gob.do/images/docs/repo/memogeo50/MemoG_6273_II_LaJaguaPalmarNuevo.pdf#page=108" target="_blank" rel="noopener">Dominican geological survey, La Jagua geological map report</a>.</p>
+      <section class="cristal-feature cristal-real" aria-label="Swimming and scenery at Laguna de Cristal">
+        <figure>
+          <img src="{{ '/assets/images/cristal/laguna-cristal-shore.webp' | relative_url }}" alt="Visitors on the shaded shore of the turquoise Laguna de Cristal" width="365" height="227" loading="lazy" decoding="async">
+          <figcaption>Relax beside the cenote</figcaption>
+        </figure>
+        <figure>
+          <img src="{{ '/assets/images/cristal/laguna-cristal-swimming.webp' | relative_url }}" alt="Swimmers and visitors on a small floating platform in Laguna de Cristal" width="360" height="266" loading="lazy" decoding="async">
+          <figcaption>Swimming in the waters of Cristal</figcaption>
+        </figure>
+      </section>
       <h2>Your Itinerary</h2>
       <ol class="itinerary">
         <li><strong>9:00 AM:</strong> Depart from the Sánchez pier in a small boat (maximum 10 guests per boat).</li>
@@ -127,20 +141,8 @@ image: /assets/images/cristal/river-boat.webp
 <section class="container cristal-gallery" aria-labelledby="cristal-gallery-title">
   <h2 id="cristal-gallery-title">Wildlife &amp; Nature Along the Journey</h2>
   <p>Discover the world of waterways, wetlands and tropical biodiversity as you travel through the rural landscapes near Los Haitises National Park. Take time to appreciate the surroundings and observe wildlife respectfully from a distance.</p>
-  <p class="cristal-photo-note">The photographs below are illustrative stock images, not photographs taken on this excursion. Wildlife sightings are not guaranteed.</p>
+  <p class="cristal-photo-note">The wildlife photographs below are illustrative stock images. Wildlife sightings are not guaranteed.</p>
   <div class="cristal-gallery-grid">
-        <figure>
-          <img src="{{ '/assets/images/cristal/tropical-waterway.webp' | relative_url }}" alt="A calm tropical waterway lined with palms and trees" loading="lazy" decoding="async">
-          <figcaption>Tropical waterways<small>Illustrative photo · Jean Daniel / Pexels</small></figcaption>
-        </figure>
-        <figure>
-          <img src="{{ '/assets/images/cristal/freshwater-lagoon.webp' | relative_url }}" alt="Clear green-blue water bordered by dense forest" loading="lazy" decoding="async">
-          <figcaption>Freshwater lagoon scenery<small>Illustrative photo · Andiravsanjani / Pexels</small></figcaption>
-        </figure>
-        <figure>
-          <img src="{{ '/assets/images/cristal/tropical-trail.webp' | relative_url }}" alt="A walking path among lush tropical plants" loading="lazy" decoding="async">
-          <figcaption>Tropical vegetation<small>Illustrative photo · Alejandro Reyes / Pexels</small></figcaption>
-        </figure>
         <figure>
           <img src="{{ '/assets/images/cristal/pelicans.webp' | relative_url }}" alt="Pelicans standing beside mangrove vegetation" loading="lazy" decoding="async">
           <figcaption>Wetland birdlife<small>Illustrative photo · Diego F. Parra / Pexels</small></figcaption>
@@ -159,7 +161,10 @@ image: /assets/images/cristal/river-boat.webp
 <style>
 .cristal-feature { margin: 1.6rem 0 2rem; }
 .cristal-feature figure, .cristal-gallery figure { margin: 0; border-radius: 14px; overflow: hidden; background: #f1f6f2; border: 1px solid #dce7df; }
-.cristal-feature img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 68%; }
+.cristal-feature img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; }
+.cristal-real { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; max-width: 900px; }
+.cristal-real img { aspect-ratio: 3 / 2; object-fit: cover; }
+@media (max-width: 540px) { .cristal-real { grid-template-columns: 1fr; max-width: 450px; } }
 .cristal-feature figcaption, .cristal-gallery figcaption { padding: .85rem 1rem; font-weight: 650; color: #173f35; }
 .cristal-feature figcaption small, .cristal-gallery figcaption small { display: block; margin-top: .25rem; font-size: .78rem; font-weight: 400; color: #4e6059; }
 .cristal-gallery { margin-top: 2rem; margin-bottom: 2rem; }
