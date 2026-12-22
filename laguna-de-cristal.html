@@ -75,6 +75,27 @@ image: /assets/images/cristal/laguna-cristal-view.webp
           <figcaption>Swimming in the waters of Cristal</figcaption>
         </figure>
       </section>
+      <section class="cristal-feature" aria-labelledby="cristal-experience-title">
+        <h2 id="cristal-experience-title">Explore Laguna de Cristal</h2>
+        <div class="cristal-real cristal-new">
+          <figure>
+            <a href="{{ '/assets/images/cristal/cristal-waterway.webp' | relative_url }}"><img src="{{ '/assets/images/cristal/cristal-waterway.webp' | relative_url }}" alt="A small boat in a forest-shaded channel leading toward turquoise water" width="429" height="578" loading="lazy" decoding="async"></a>
+            <figcaption>Waterways of Cristal</figcaption>
+          </figure>
+          <figure>
+            <a href="{{ '/assets/images/cristal/cristal-boats.webp' | relative_url }}"><img src="{{ '/assets/images/cristal/cristal-boats.webp' | relative_url }}" alt="Two small boats at the edge of the turquoise lagoon" width="429" height="579" loading="lazy" decoding="async"></a>
+            <figcaption>Boats by Laguna de Cristal</figcaption>
+          </figure>
+          <figure>
+            <a href="{{ '/assets/images/cristal/cristal-rope-swing.webp' | relative_url }}"><img src="{{ '/assets/images/cristal/cristal-rope-swing.webp' | relative_url }}" alt="A visitor swinging above the turquoise cenote" width="397" height="468" loading="lazy" decoding="async"></a>
+            <figcaption>Rope swing at Laguna de Cristal</figcaption>
+          </figure>
+          <figure>
+            <a href="{{ '/assets/images/cristal/cristal-wooden-dock.webp' | relative_url }}"><img src="{{ '/assets/images/cristal/cristal-wooden-dock.webp' | relative_url }}" alt="A wooden dock extending into turquoise lagoon water" width="389" height="184" loading="lazy" decoding="async"></a>
+            <figcaption>The wooden dock at Cristal</figcaption>
+          </figure>
+        </div>
+      </section>
       <h2>Your Itinerary</h2>
       <ol class="itinerary">
         <li><strong>9:00 AM:</strong> Depart from the Sánchez pier in a small boat (maximum 10 guests per boat).</li>
@@ -164,6 +185,8 @@ image: /assets/images/cristal/laguna-cristal-view.webp
 .cristal-feature img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; }
 .cristal-real { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; max-width: 900px; }
 .cristal-real img { aspect-ratio: 3 / 2; object-fit: cover; }
+.cristal-new { align-items: start; }
+.cristal-new img { width: 100%; height: auto; aspect-ratio: auto; max-height: 420px; object-fit: contain; }
 @media (max-width: 540px) { .cristal-real { grid-template-columns: 1fr; max-width: 450px; } }
 .cristal-feature figcaption, .cristal-gallery figcaption { padding: .85rem 1rem; font-weight: 650; color: #173f35; }
 .cristal-feature figcaption small, .cristal-gallery figcaption small { display: block; margin-top: .25rem; font-size: .78rem; font-weight: 400; color: #4e6059; }

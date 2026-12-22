@@ -70,7 +70,27 @@ description: Explore whale watching, waterfalls, beaches, caves, buggies, boats,
   </p>
   {% endif %}
 
-{% if section.id == "boats-catamarans" %}
+{% if section.id == "laguna-de-cristal" %}
+
+  <p class="section-desc">Explore the waterways and turquoise waters of a natural limestone cenote near Los Haitises National Park. <a href="{{ '/laguna-de-cristal/' | relative_url }}">Discover the Laguna de Cristal excursion</a>.</p>
+  <div class="cristal-gallery-photos">
+    {% for item in section.items %}
+    <figure class="card">
+      <a href="{{ item.src | relative_url }}">
+        <img loading="lazy" decoding="async" src="{{ item.src | relative_url }}" alt="{{ item.alt | escape }}">
+      </a>
+      <figcaption>{{ item.caption | escape }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+  <style>
+    #laguna-de-cristal .cristal-gallery-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+    #laguna-de-cristal .cristal-gallery-photos figure { margin: 0; overflow: hidden; }
+    #laguna-de-cristal .cristal-gallery-photos img { display: block; width: 100%; height: auto; max-height: 420px; aspect-ratio: auto; object-fit: contain; }
+    @media (max-width: 540px) { #laguna-de-cristal .cristal-gallery-photos { grid-template-columns: 1fr; } }
+  </style>
+
+{% elsif section.id == "boats-catamarans" %}
 
   <div class="gallery-media-row">
 

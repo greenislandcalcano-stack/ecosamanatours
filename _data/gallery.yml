@@ -112,3 +112,19 @@ sections:
       - src: "/assets/images/galleria/samana-whale-monument.jpg"
         alt: "Whale monument in Samaná"
         caption: "Whale monument in Samaná"
+
+  - id: laguna-de-cristal
+    title: "Laguna de Cristal & Barracote River"
+    items:
+      - src: "/assets/images/cristal/cristal-waterway.webp"
+        alt: "A small boat in a forest-shaded channel leading toward turquoise water"
+        caption: "Waterways of Cristal"
+      - src: "/assets/images/cristal/cristal-boats.webp"
+        alt: "Two small boats at the edge of the turquoise lagoon"
+        caption: "Boats by Laguna de Cristal"
+      - src: "/assets/images/cristal/cristal-rope-swing.webp"
+        alt: "A visitor swinging above the turquoise cenote"
+        caption: "Rope swing at Laguna de Cristal"
+      - src: "/assets/images/cristal/cristal-wooden-dock.webp"
+        alt: "A wooden dock extending into turquoise lagoon water"
+        caption: "The wooden dock at Cristal"
