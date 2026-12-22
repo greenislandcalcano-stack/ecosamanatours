@@ -12,8 +12,12 @@ permalink: /cayo-levantado.html
 
   <title>Cayo Levantado Day Pass | EcoSamana Adventures</title>
 
+  {% if site.data.tour_availability.cayo_levantado == true %}
   <meta name="description"
         content="Enjoy a relaxing day trip to Cayo Levantado in Samaná Bay with EcoSamana Adventures. Boat transfer, beach time, island views, and a tropical experience perfect for couples, families, and small groups.">
+  {% else %}
+  <meta name="description" content="Cayo Levantado Day Pass is temporarily unavailable. Reservations and payments are currently paused.">
+  {% endif %}
 
   <link rel="stylesheet" href="/assets/css/styles.css">
 
@@ -143,6 +147,8 @@ permalink: /cayo-levantado.html
 </head>
 
 <body>
+
+{% if site.data.tour_availability.cayo_levantado == true %}
 
 <header class="site-header">
   <div class="container navbar">
@@ -429,6 +435,18 @@ permalink: /cayo-levantado.html
     </div>
   </div>
 </section>
+
+{% else %}
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="{{ '/' | relative_url }}">EcoSamana Adventures 🌿</a>
+  </div>
+</header>
+<main class="container" style="max-width:900px;margin:2rem auto;">
+  <h1 style="text-align:center;">Cayo Levantado Day Pass</h1>
+  {% include tour-paused.html %}
+</main>
+{% endif %}
 
 </body>
 </html>
