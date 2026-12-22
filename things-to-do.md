@@ -306,7 +306,9 @@ Kayak Tour in Los Haitises
         <h2>3. Relax at Cayo Levantado</h2>
 
         <div class="hero-ctas">
+{% if site.data.tour_availability.cayo_levantado == true %}
           <a class="btn" href="/cayo-levantado.html">Discover Cayo Levantado</a>
+{% endif %}
         </div>
       </section>
 
