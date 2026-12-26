@@ -1,11 +1,19 @@
 ---
-layout: page
-title: "The Secret Treasure – Pirate Excursion in Samaná"
+layout: null
 permalink: /secret-treasure/
+sitemap: false
 ---
-{% if site.data.tour_availability.treasure_hunt == true %}
-<p>Find the latest itinerary and booking details on our official Pirate Treasure Hunt page.</p>
-<a class="btn" href="{{ '/treasure-hunt/' | relative_url }}">Explore the Pirate Treasure Hunt</a>
-{% else %}
-{% include tour-paused.html %}
-{% endif %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Treasure Hunt &amp; Snorkeling | EcoSamana Adventures</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://eco-samana.com/treasure-hunt/">
+  <meta http-equiv="refresh" content="0; url=/treasure-hunt/">
+</head>
+<body>
+  <p>This excursion has moved. <a href="/treasure-hunt/">See Treasure Hunt &amp; Snorkeling</a>.</p>
+</body>
+</html>

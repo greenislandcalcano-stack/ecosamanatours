@@ -5,6 +5,8 @@ permalink: /tours/
 description: "Explore EcoSamana Adventures' guided excursions in Samaná, from whale watching and Los Haitises to El Limón Waterfall and island adventures."
 ---
 
+{% include weekly-departures.html %}
+
 <section class="container" aria-label="Available EcoSamana excursions">
   <div class="card-grid compact mt-2">
     <div class="tour-card">
@@ -77,14 +79,5 @@ description: "Explore EcoSamana Adventures' guided excursions in Samaná, from w
         <p>Explore mangroves, caves and tropical waterways.</p>
       </a>
     </div>
-{% if site.data.tour_availability.snorkeling == true %}
-    <div class="tour-card">
-      <a href="{{ '/snorkeling-cayo-vigia/' | relative_url }}">
-        <img src="{{ '/assets/images/vigia-snorkeling-01.jpg' | relative_url }}" alt="Sailing &amp; Snorkeling" loading="lazy">
-        <h3>Sailing &amp; Snorkeling</h3>
-        <p>Enjoy Samaná Bay and its snorkeling spots.</p>
-      </a>
-    </div>
-{% endif %}
   </div>
 </section>

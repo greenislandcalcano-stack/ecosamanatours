@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Pirate Treasure Hunt – Hidden Coves & Island Adventure"
+title: "Treasure Hunt & Snorkeling – Hidden Coves & Island Adventure"
 permalink: /treasure-hunt/
 description: "Turn your day at sea into a real-life pirate story along the Samaná Bay coastline. This exclusive family adventure combines easy snorkeling, a pirate treasure hunt, and relaxing beach time near Santa Bárbara de Samaná."
 keywords: "pirate treasure hunt samana, adventure tour dominican republic, island treasure experience, family adventure samana, pirate tour samana"
@@ -124,7 +124,7 @@ image: /assets/images/pirate-hero.jpg
 <section class="tour-hero">
   <div class="container center">
 
-    <h1>Pirate Treasure Hunt – Hidden Coves &amp; Island Adventure</h1>
+    <h1>Treasure Hunt &amp; Snorkeling – Hidden Coves &amp; Island Adventure</h1>
 
     <p>
       Turn your day at sea into a real-life pirate story with one of the most original
@@ -136,6 +136,8 @@ image: /assets/images/pirate-hero.jpg
       <span>👨‍👩‍👧 Ideal for families</span>
       <span>🌊 Snorkeling + beach time</span>
     </div>
+
+    {% include weekly-tour-departures.html tour="treasure" %}
 
     <div class="hero-ctas">
       <a class="btn" href="/book?tour=treasure-hunt">
@@ -187,11 +189,15 @@ image: /assets/images/pirate-hero.jpg
       and every stop feels like part of a cinematic Caribbean story.
     </p>
 
+    <h2>Explore Samaná Bay</h2>
+    <p>Enjoy coastal views on the boat ride and explore sheltered snorkeling spots near Cayo Vigía and elsewhere along the bay when sea conditions permit. The crew selects suitable stops for the group, with guidance for beginners and a focus on responsible reef care.</p>
+    <p>The vessel, itinerary and snorkeling stops depend on weather and operational availability; please confirm the details with our team before booking.</p>
+
     <h2>What’s Included</h2>
 
     <ul>
       <li>Boat and certified crew</li>
-      <li>Snorkeling gear</li>
+      <li>Snorkeling gear and life jackets</li>
       <li>Pirate treasure hunt experience</li>
       <li>Treasure chest surprises</li>
       <li>Soft drinks and water</li>
@@ -235,9 +241,13 @@ image: /assets/images/pirate-hero.jpg
 <section class="tour-gallery">
   <div class="container">
 
-    <h2 class="center">Pirate Treasure Hunt Highlights</h2>
+    <h2 class="center">Treasure Hunt &amp; Snorkeling Highlights</h2>
 
     <div class="tour-gallery-grid">
+
+      <figure>
+        <img src="/assets/images/vigia-snorkeling-01.jpg" alt="Snorkeling near Cayo Vigía in Samaná Bay">
+      </figure>
 
       <figure>
         <img src="/assets/images/snorkeling-001.jpg" alt="Guests snorkeling in Samaná">
@@ -273,7 +283,7 @@ image: /assets/images/pirate-hero.jpg
     <br>
 
     <a class="btn" href="/book?tour=treasure-hunt">
-      Book Treasure Hunt Tour
+      Book Treasure Hunt &amp; Snorkeling
     </a>
 
   </div>

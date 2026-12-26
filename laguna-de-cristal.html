@@ -17,9 +17,11 @@ image: /assets/images/cristal/laguna-cristal-view.webp
     </p>
     <div class="hero-meta">
       <span>9:00 AM – 2:00 PM</span>
-      <span>Monday · Wednesday · Friday</span>
+      <span>{{ site.data.weekly_departures.cristal | join: " · " }}</span>
       <span>Maximum 10 guests per boat</span>
     </div>
+    {% include weekly-tour-departures.html tour="cristal" %}
+
     <div class="hero-ctas">
       <a class="btn" href="{{ '/book/' | relative_url }}?tour=laguna-de-cristal">Book Now</a>
       <a class="btn secondary" href="https://wa.me/15046572553?text=Hello%20EcoSamana%20Adventures!%20I%20would%20like%20to%20book%20the%20Laguna%20de%20Cristal%20excursion%20from%20S%C3%A1nchez." target="_blank" rel="noopener">Chat on WhatsApp</a>
@@ -138,7 +140,7 @@ image: /assets/images/cristal/laguna-cristal-view.webp
       <div class="card key-info">
         <h3>Key Info</h3>
         <ul>
-          <li><strong>Days:</strong> Monday, Wednesday, Friday</li>
+          <li><strong>Shared departure days:</strong> {{ site.data.weekly_departures.cristal | join: ", " }}</li>
           <li><strong>Departure:</strong> 9:00 AM from Sánchez pier</li>
           <li><strong>Return:</strong> 2:00 PM to Sánchez pier, before optional lunch</li>
           <li><strong>Duration:</strong> 5 hours, excluding lunch</li>

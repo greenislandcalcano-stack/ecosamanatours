@@ -1,0 +1,26 @@
+<section class="weekly-departures weekly-departures--overview" aria-label="Weekly excursion schedule">
+  <h2>Weekly Excursion Schedule</h2>
+  <p>Join a scheduled shared boat departure, or ask us about a private tour on another day.</p>
+  <div class="weekly-overview">
+    {% for day in site.data.weekly_departures.week %}
+      <div class="weekly-overview-day">
+        <h3>{{ day }}</h3>
+        {% if site.data.weekly_departures.haitises contains day %}
+          <span class="weekly-route">Los Haitises</span>
+          <a href="{{ '/haitises-half-day-sanchez.html' | relative_url }}">Half-day from Sánchez</a>
+          <a href="{{ '/caves-and-boating.html' | relative_url }}">Full-day from Samaná</a>
+          {% if site.data.tour_availability.kayak == true %}<a href="{{ '/kayak-los-haitises/' | relative_url }}">Kayak Los Haitises</a>{% endif %}
+        {% elsif site.data.weekly_departures.cristal contains day %}
+          <span class="weekly-route">Laguna de Cristal</span>
+          <a href="{{ '/laguna-de-cristal/' | relative_url }}">From Sánchez</a>
+        {% elsif site.data.tour_availability.treasure_hunt == true and site.data.weekly_departures.treasure contains day %}
+          <a class="weekly-route" href="{{ '/treasure-hunt/' | relative_url }}">Treasure Hunt &amp; Snorkeling</a>
+        {% else %}
+          <span class="weekly-flexible">Private / special tours on request</span>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+  <p class="weekly-daily"><strong>Available daily:</strong> <a href="{{ '/el-limon/' | relative_url }}">El Limón Waterfall</a> · <a href="{{ '/eco-buggies.html' | relative_url }}">Eco-Buggies</a> · <a href="{{ '/whale-watching/' | relative_url }}">Whale Watching</a> (January–March).</p>
+  <p class="weekly-note">Schedules are for shared departures. Private and special departures, including cruise requests, are subject to availability and confirmation. Weather and sea conditions may affect operations.</p>
+</section>

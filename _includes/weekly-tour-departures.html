@@ -1,0 +1,15 @@
+{% assign scheduled_days = site.data.weekly_departures[include.tour] %}
+<section class="weekly-departures weekly-departures--tour" aria-label="Weekly departure schedule">
+  <h2>Weekly Departure Schedule</h2>
+  <p><strong>Shared departures:</strong> {{ scheduled_days | join: " · " }}</p>
+  <ul class="weekly-days" aria-label="Shared departure days">
+    {% for day in site.data.weekly_departures.week %}
+      {% if scheduled_days contains day %}
+        <li class="weekly-day is-scheduled"><abbr title="{{ day }}">{{ day | slice: 0, 3 }}</abbr><span>Scheduled</span></li>
+      {% else %}
+        <li class="weekly-day"><abbr title="{{ day }}">{{ day | slice: 0, 3 }}</abbr><span>—</span></li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+  <p class="weekly-note"><strong>Private or special departures:</strong> other days on request. All departures are subject to availability, weather and confirmation.</p>
+</section>

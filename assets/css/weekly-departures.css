@@ -1,0 +1,25 @@
+.weekly-departures {
+  box-sizing: border-box; width: 100%; max-width: 1120px; margin: 1.5rem auto;
+  padding: clamp(1rem, 2.5vw, 1.75rem); border: 1px solid #d5e5de;
+  border-radius: 18px; background: #f7faf8; color: #183a30; text-align: left;
+}
+.weekly-departures h2 { color: #164d3b; margin: 0 0 .45rem; font-size: clamp(1.25rem, 2.5vw, 1.65rem); line-height: 1.25; }
+.weekly-departures p { color: #254c40; margin: .5rem 0; line-height: 1.5; }
+.weekly-departures a { color: #126047; text-decoration: underline; text-underline-offset: 3px; }
+.weekly-departures .weekly-note { color: #40594f; font-size: .9rem; margin: .8rem 0 0; }
+.weekly-days, .weekly-overview { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .45rem; margin: .9rem 0; padding: 0; list-style: none; }
+.weekly-day { background: #edf2ef; border-radius: 9px; padding: .7rem .25rem; text-align: center; color: #475d54; display: flex; flex-direction: column; gap: .2rem; justify-content: center; margin: 0; }
+.weekly-day abbr { text-decoration: none; font-weight: 700; }
+.weekly-day span { font-size: .75rem; }
+.weekly-day.is-scheduled { background: #16674d; color: white; }
+.weekly-overview-day { display: flex; flex-direction: column; gap: .4rem; border: 1px solid #d5e5de; border-radius: 10px; padding: .75rem .6rem; background: white; min-width: 0; overflow-wrap: anywhere; }
+.weekly-overview-day h3 { font-size: .86rem; color: #49675a; margin: 0 0 .2rem; }
+.weekly-route { font-weight: 750; font-size: .95rem; color: #164d3b; line-height: 1.25; }
+.weekly-overview-day a { font-size: .86rem; }
+.weekly-flexible { color: #53695f; font-size: .86rem; }
+.weekly-daily { border-top: 1px solid #d5e5de; padding-top: .8rem; }
+@media (max-width: 900px) { .weekly-overview { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+@media (max-width: 540px) {
+  .weekly-overview { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .weekly-days { grid-template-columns: repeat(4,minmax(0,1fr)); }
+}

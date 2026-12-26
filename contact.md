@@ -25,8 +25,8 @@ description: "Contact Eco-Samaná Adventures for tour reservations, questions ab
       Chat on WhatsApp – Fast Reply
     </a>
 
-    {% if site.data.tour_availability.kayak != true or site.data.tour_availability.treasure_hunt != true or site.data.tour_availability.snorkeling != true %}
-    <p class="contact-note" role="status">Temporarily unavailable: {% unless site.data.tour_availability.kayak == true %}Kayaking. {% endunless %}{% unless site.data.tour_availability.treasure_hunt == true %}Treasure Hunt. {% endunless %}{% unless site.data.tour_availability.snorkeling == true %}Sailing &amp; Snorkeling. {% endunless %}Please choose an available excursion.</p>
+    {% if site.data.tour_availability.kayak != true or site.data.tour_availability.treasure_hunt != true %}
+    <p class="contact-note" role="status">Temporarily unavailable: {% unless site.data.tour_availability.kayak == true %}Kayaking. {% endunless %}{% unless site.data.tour_availability.treasure_hunt == true %}Treasure Hunt &amp; Snorkeling. {% endunless %}Please choose an available excursion.</p>
     {% endif %}
     <p class="contact-note">📲 Most travelers contact us via WhatsApp for quick answers and availability.</p>
 
