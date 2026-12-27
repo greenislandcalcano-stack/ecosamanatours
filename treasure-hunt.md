@@ -105,8 +105,17 @@ image: /assets/images/pirate-hero.jpg
   gap:24px;
 }
 
+.tour-gallery-grid figure{
+  margin:0;
+  min-width:0;
+}
+
 .tour-gallery-grid img{
+  display:block;
   width:100%;
+  height:auto;
+  aspect-ratio:16/9;
+  object-fit:cover;
   border-radius:20px;
 }
 
@@ -254,7 +263,7 @@ image: /assets/images/pirate-hero.jpg
       </figure>
 
       <figure>
-        <img src="/assets/images/snorkeling-003.jpg" alt="Rocky coastline in Samaná Bay">
+        <img src="{{ '/assets/images/samana-catamaran-harbor.webp' | relative_url }}" alt="Sailing catamaran overlooking Samaná harbor" loading="lazy" decoding="async" width="1672" height="941">
       </figure>
 
       <figure>
@@ -262,7 +271,7 @@ image: /assets/images/pirate-hero.jpg
       </figure>
 
       <figure>
-        <img src="/assets/images/snorkeling-tunel.jpg" alt="Hidden coastal tunnel in Samaná">
+        <img src="{{ '/assets/images/samana-sailing-pirate-flag.webp' | relative_url }}" alt="Pirate flag and sailboats on the waters of Samaná Bay" loading="lazy" decoding="async" width="1672" height="941">
       </figure>
 
     </div>
