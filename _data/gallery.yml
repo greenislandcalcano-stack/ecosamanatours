@@ -31,9 +31,9 @@ sections:
   - id: mangroves
     title: Mangroves
     items:
-      - src: /assets/images/mangrove-kayak-01.jpg
-        alt: Kayaking through mangrove channels
-        caption: Kayak through mangroves
+      - src: /assets/images/los-haitises-mangrove-boat.webp
+        alt: Boat navigating the mangrove channels of Los Haitises National Park
+        caption: Boat ride through Los Haitises mangroves
 
   - id: waterfalls
     title: Waterfalls
