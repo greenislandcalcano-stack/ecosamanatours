@@ -6,15 +6,72 @@ description: Explore whale watching, waterfalls, beaches, caves, buggies, boats,
 ---
 
 <style>
-  #caves .grid .card { max-width: 440px; }
-  #caves .grid .card a { display: block; }
-  #caves .grid .card img {
+  /* Keep a stable grid even when a section contains just one photograph. */
+  .gallery-wrap .gallery-section > .grid,
+  .gallery-wrap .gallery-image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+  }
+  .gallery-wrap .gallery-section > .grid > .card,
+  .gallery-wrap .gallery-image-grid > .card {
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+  }
+  .gallery-wrap .gallery-section > .grid > .card > a,
+  .gallery-wrap .gallery-image-grid > .card > a {
+    display: block;
+  }
+  .gallery-wrap .gallery-section > .grid > .card img,
+  .gallery-wrap .gallery-image-grid > .card img {
     display: block;
     width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center;
+  }
+  .gallery-wrap #samana-town-countryside > .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .gallery-wrap .cayo-levantado-feature .tour-gallery-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+  }
+  .gallery-wrap .cayo-levantado-feature .tour-gallery-grid img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+  /* Preserve the entire vertical archaeological photograph. */
+  .gallery-wrap #caves > .grid > .card {
+    max-width: 440px;
+  }
+  .gallery-wrap #caves > .grid > .card img {
     height: auto;
     max-height: none;
     aspect-ratio: auto;
     object-fit: contain;
+  }
+  @media (max-width: 900px) {
+    .gallery-wrap #samana-town-countryside > .grid,
+    .gallery-wrap .cayo-levantado-feature .tour-gallery-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 600px) {
+    .gallery-wrap .gallery-section > .grid,
+    .gallery-wrap .gallery-image-grid,
+    .gallery-wrap #samana-town-countryside > .grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+    .gallery-wrap .cayo-levantado-feature .tour-gallery-grid {
+      gap: 12px;
+    }
   }
 </style>
 
