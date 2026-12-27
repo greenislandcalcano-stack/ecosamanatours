@@ -5,6 +5,19 @@ permalink: /gallery/
 description: Explore whale watching, waterfalls, beaches, caves, buggies, boats, and the natural beauty of Samaná through our photo and video gallery.
 ---
 
+<style>
+  #caves .grid .card { max-width: 440px; }
+  #caves .grid .card a { display: block; }
+  #caves .grid .card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+</style>
+
 <div class="gallery-wrap">
 
 {% for section in site.data.gallery.sections %}
