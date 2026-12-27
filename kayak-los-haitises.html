@@ -5,8 +5,6 @@ permalink: /kayak-los-haitises/
 description: Kayak through the mangroves of Los Haitises National Park with EcoSamana Adventures. A peaceful eco-adventure with caves, birds, nature, and family-friendly exploration.
 ---
 
-{% if site.data.tour_availability.kayak == true %}
-
 <section class="hero hero-curves kayak-hero">
 
   <div class="hero__overlay"></div>
@@ -26,6 +24,7 @@ EcoSamana Adventures offers one of the most peaceful and immersive kayak tours i
       tropical birds, and the emerald waters of Los Haitises National Park.
     </p>
 
+    {% if site.data.tour_availability.kayak == true %}
     {% include weekly-tour-departures.html tour="haitises" %}
 
     <div class="hero__cta">
@@ -35,6 +34,9 @@ EcoSamana Adventures offers one of the most peaceful and immersive kayak tours i
         Book by WhatsApp
       </a>
     </div>
+    {% else %}
+    {% include tour-paused.html %}
+    {% endif %}
 
   </div>
 
@@ -307,11 +309,15 @@ EcoSamana Adventures offers one of the most peaceful and immersive kayak tours i
 
     <p class="price-large">From US$95 per adult</p>
     <p>Children: US$70</p>
-    <p>Private family and small-group options available.</p>
+    <p>Private family and small-group options.</p>
+    {% if site.data.tour_availability.kayak == true %}
 {% include secure-payment.html %}
     <a class="btn btn--gold" href="https://wa.me/15046572553" target="_blank">
       Reserve Your Kayak Tour
     </a>
+    {% else %}
+    <p>Indicative rates for reference only. Reservations are currently paused.</p>
+    {% endif %}
 
   </div>
 </section>
@@ -375,7 +381,3 @@ EcoSamana Adventures offers one of the most peaceful and immersive kayak tours i
 }
 </style>
 
-{% else %}
-<h1 class="center">Kayak Tour in Los Haitises</h1>
-{% include tour-paused.html %}
-{% endif %}

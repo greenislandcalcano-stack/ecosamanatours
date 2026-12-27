@@ -7,8 +7,6 @@ keywords: "pirate treasure hunt samana, adventure tour dominican republic, islan
 image: /assets/images/pirate-hero.jpg
 ---
 
-{% if site.data.tour_availability.treasure_hunt == true %}
-
 <style>
 .parchment-opening{
   width:100%;
@@ -171,6 +169,7 @@ image: /assets/images/pirate-hero.jpg
       <span>🌊 Snorkeling + beach time</span>
     </div>
 
+    {% if site.data.tour_availability.treasure_hunt == true %}
     {% include weekly-tour-departures.html tour="treasure" %}
 
     <div class="hero-ctas">
@@ -183,6 +182,9 @@ image: /assets/images/pirate-hero.jpg
         Chat on WhatsApp
       </a>
     </div>
+    {% else %}
+    {% include tour-paused.html %}
+    {% endif %}
 
   </div>
 </section>
@@ -267,6 +269,7 @@ image: /assets/images/pirate-hero.jpg
   <div class="container">
 
     <h2 class="center">Prices</h2>
+    {% unless site.data.tour_availability.treasure_hunt == true %}<p class="center">Indicative rates for reference only. Reservations are currently paused.</p>{% endunless %}
 
     <div class="price-grid">
 
@@ -325,6 +328,7 @@ image: /assets/images/pirate-hero.jpg
   </div>
 </section>
 
+{% if site.data.tour_availability.treasure_hunt == true %}
 <section class="tour-bottom-cta center">
   <div class="container">
 
@@ -343,7 +347,4 @@ image: /assets/images/pirate-hero.jpg
 
   </div>
 </section>
-
-{% else %}
-{% include tour-paused.html %}
 {% endif %}

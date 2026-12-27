@@ -148,8 +148,6 @@ permalink: /cayo-levantado.html
 
 <body>
 
-{% if site.data.tour_availability.cayo_levantado == true %}
-
 <header class="site-header">
   <div class="container navbar">
 
@@ -166,10 +164,9 @@ permalink: /cayo-levantado.html
         <div class="dropdown-content">
           <a href="/laguna-de-cristal/">Laguna de Cristal</a>
           <a href="/el-limon/">El Limón Waterfall</a>
-{% if site.data.tour_availability.treasure_hunt == true %}
-          <a href="/treasure-hunt/">Treasure Hunt &amp; Snorkeling</a>
-{% endif %}
-          <a href="/cayo-levantado.html">Cayo Levantado</a>
+          <a href="/treasure-hunt/">Treasure Hunt &amp; Snorkeling{% unless site.data.tour_availability.treasure_hunt == true %} (Coming soon){% endunless %}</a>
+          <a href="/kayak-los-haitises/">Kayak Los Haitises{% unless site.data.tour_availability.kayak == true %} (Coming soon){% endunless %}</a>
+          <a href="/cayo-levantado.html">Cayo Levantado{% unless site.data.tour_availability.cayo_levantado == true %} (Coming soon){% endunless %}</a>
           <a href="/whales.html">Whale Watching</a>
           <a href="/eco-buggies.html">Eco-Buggies &amp; Beach Adventure</a>
           <a href="/caves-and-boating.html">Los Haitises Caves &amp; Boating Tour</a>
@@ -178,11 +175,13 @@ permalink: /cayo-levantado.html
 
       <a href="/contact/">Contact</a>
 
+      {% if site.data.tour_availability.cayo_levantado == true %}
       <a class="btn btn--gold"
          href="https://wa.me/15046572553?text=Hello%20EcoSamana%20Adventures!%20I%20want%20to%20book%20the%20Cayo%20Levantado%20Day%20Pass."
          target="_blank" rel="noopener">
         Book Now
       </a>
+      {% endif %}
     </nav>
   </div>
 </header>
@@ -190,6 +189,7 @@ permalink: /cayo-levantado.html
 <section class="tour-hero">
   <div class="tour-hero-content">
     <h1>Cayo Levantado Day Pass</h1>
+    {% unless site.data.tour_availability.cayo_levantado == true %}{% include tour-paused.html %}{% endunless %}
 
     <p>
       A relaxed island getaway in the heart of Samaná Bay with boat transfer, beach time,
@@ -245,6 +245,7 @@ permalink: /cayo-levantado.html
         </div>
       </div>
 
+      {% if site.data.tour_availability.cayo_levantado == true %}
       <div class="tour-actions">
         <a class="btn btn--primary"
            href="https://wa.me/15046572553?text=Hello%20EcoSamana%20Adventures!%20I%20want%20to%20book%20the%20Cayo%20Levantado%20Day%20Pass."
@@ -258,6 +259,9 @@ permalink: /cayo-levantado.html
           Chat on WhatsApp
         </a>
       </div>
+      {% else %}
+      <p>Indicative rates for reference only. Reservations are currently paused.</p>
+      {% endif %}
     </div>
 
     <div>
@@ -395,7 +399,7 @@ permalink: /cayo-levantado.html
       <div class="tour-faq-item">
         <h3>Can I book a private boat?</h3>
         <p>
-          Yes. Private boat service is available from US$600 for groups up to 10 people, subject to availability.
+          {% if site.data.tour_availability.cayo_levantado == true %}Yes. Private boat service is available from US$600 for groups up to 10 people, subject to availability.{% else %}Private boat service is temporarily unavailable. The reference rate is from US$600 for groups up to 10 people.{% endif %}
         </p>
       </div>
 
@@ -409,6 +413,7 @@ permalink: /cayo-levantado.html
   </div>
 </section>
 
+{% if site.data.tour_availability.cayo_levantado == true %}
 <section class="tour-cta-band">
   <div class="tour-info-wrap">
     <h2>Ready for a Beach Day in Cayo Levantado?</h2>
@@ -432,17 +437,6 @@ permalink: /cayo-levantado.html
     </div>
   </div>
 </section>
-
-{% else %}
-<header class="site-header">
-  <div class="container navbar">
-    <a class="brand" href="{{ '/' | relative_url }}">EcoSamana Adventures 🌿</a>
-  </div>
-</header>
-<main class="container" style="max-width:900px;margin:2rem auto;">
-  <h1 style="text-align:center;">Cayo Levantado Day Pass</h1>
-  {% include tour-paused.html %}
-</main>
 {% endif %}
 
 </body>
