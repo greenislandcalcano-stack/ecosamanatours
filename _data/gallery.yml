@@ -35,6 +35,13 @@ sections:
         alt: Boat navigating the mangrove channels of Los Haitises National Park
         caption: Boat ride through Los Haitises mangroves
 
+  - id: caves
+    title: "Los Haitises – Caves & Taíno Rock Art"
+    items:
+      - src: /assets/images/macocael-semie.webp
+        alt: Taíno pictograph on a limestone cave wall in Los Haitises
+        caption: Taíno rock art in Los Haitises National Park
+
   - id: waterfalls
     title: Waterfalls
     items:
