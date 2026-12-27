@@ -68,6 +68,31 @@ image: /assets/images/pirate-hero.jpg
   border-radius:24px;
 }
 
+.snorkeling-video-grid{
+  display:grid;
+  grid-template-columns:minmax(0,3.16fr) minmax(0,1fr);
+  gap:20px;
+  align-items:start;
+  max-width:900px;
+  margin:30px auto 40px;
+}
+.snorkeling-video-grid figure{margin:0;min-width:0;}
+.snorkeling-video-grid video{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16/9;
+  object-fit:contain;
+  background:#092a35;
+  border-radius:16px;
+}
+.snorkeling-video-grid .portrait-video video{aspect-ratio:608/1080;}
+.snorkeling-video-grid figcaption{margin-top:8px;text-align:center;font-weight:600;}
+@media (max-width:640px){
+  .snorkeling-video-grid{grid-template-columns:minmax(0,1fr);}
+  .snorkeling-video-grid .portrait-video{width:100%;max-width:340px;justify-self:center;}
+}
+
 .tour-content,
 .tour-gallery,
 .tour-pricing,
@@ -164,6 +189,27 @@ image: /assets/images/pirate-hero.jpg
 
 <section class="container mt-3">
   <h2 class="center">Video Highlights</h2>
+
+  <div class="snorkeling-video-grid">
+    <figure>
+      <video controls playsinline preload="none" width="1280" height="720"
+             poster="{{ '/assets/videos/snorkeling-samana-bay.webp' | relative_url }}"
+             aria-label="Aerial view of snorkeling in Samaná Bay">
+        <source src="{{ '/assets/videos/snorkeling-samana-bay.mp4' | relative_url }}" type="video/mp4">
+        <a href="{{ '/assets/videos/snorkeling-samana-bay.mp4' | relative_url }}">Watch the snorkeling video</a>.
+      </video>
+      <figcaption>Snorkeling in Samaná Bay</figcaption>
+    </figure>
+    <figure class="portrait-video">
+      <video controls playsinline preload="none" width="608" height="1080"
+             poster="{{ '/assets/videos/crystal-clear-samana.webp' | relative_url }}"
+             aria-label="Crystal-clear waters of Samaná">
+        <source src="{{ '/assets/videos/crystal-clear-samana.mp4' | relative_url }}" type="video/mp4">
+        <a href="{{ '/assets/videos/crystal-clear-samana.mp4' | relative_url }}">Watch the clear-water video</a>.
+      </video>
+      <figcaption>Crystal-clear waters of Samaná</figcaption>
+    </figure>
+  </div>
 
   <div class="video-wrapper">
     <iframe
