@@ -6,6 +6,9 @@ sections:
       - src: /assets/images/catamaran-samana-01.jpg
         alt: Catamaran in Samaná Bay at golden hour
         caption: Catamaran in Samaná Bay
+      - src: /assets/images/samana-catamaran-harbor.webp
+        alt: Sailing catamaran overlooking Samaná harbor
+        caption: Catamaran and the Samaná waterfront
 
   - id: snorkeling
     title: Snorkeling
@@ -13,6 +16,9 @@ sections:
       - src: /assets/images/snorkeling-001.jpg
         alt: Snorkeling over coral reef
         caption: Snorkeling in clear waters
+      - src: /assets/images/samana-sailing-pirate-flag.webp
+        alt: Pirate flag aboard a catamaran with sailboats on Samaná Bay
+        caption: Pirate adventures on Samaná Bay
 
   - id: beaches
     title: Secret Beaches
