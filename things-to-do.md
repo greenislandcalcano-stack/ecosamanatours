@@ -192,11 +192,9 @@ document.addEventListener("DOMContentLoaded", function () {
       allow="autoplay; encrypted-media; gyroscope; picture-in-picture"
       allowfullscreen>
     </iframe>
-{% if site.data.tour_availability.kayak == true %}
 <a href="/kayak-los-haitises/">
-Kayak Tour in Los Haitises
+Kayak Tour in Los Haitises{% unless site.data.tour_availability.kayak == true %} (Coming soon){% endunless %}
 </a>
-{% endif %}
     <div class="video-overlay">
       <h1>Things To Do in Samaná</h1>
       <p>Waterfalls, whales, snorkeling, and unforgettable adventures with EcoSamana.</p>
@@ -306,9 +304,7 @@ Kayak Tour in Los Haitises
         <h2>3. Relax at Cayo Levantado</h2>
 
         <div class="hero-ctas">
-{% if site.data.tour_availability.cayo_levantado == true %}
-          <a class="btn" href="/cayo-levantado.html">Discover Cayo Levantado</a>
-{% endif %}
+<a class="btn" href="/cayo-levantado.html">Discover Cayo Levantado{% unless site.data.tour_availability.cayo_levantado == true %} (Coming soon){% endunless %}</a>
         </div>
       </section>
 
@@ -326,11 +322,7 @@ Kayak Tour in Los Haitises
         <h2>5. Go Snorkeling</h2>
 
         <div class="hero-ctas">
-          {% if site.data.tour_availability.treasure_hunt == true %}
-<a class="btn" href="/treasure-hunt/">Book Treasure Hunt &amp; Snorkeling</a>
-{% else %}
-<p><strong>EcoSamana snorkeling tours are temporarily unavailable.</strong></p>
-{% endif %}
+          <a class="btn" href="/treasure-hunt/">View Treasure Hunt &amp; Snorkeling{% unless site.data.tour_availability.treasure_hunt == true %} (Coming soon){% endunless %}</a>
         </div>
       </section>
 

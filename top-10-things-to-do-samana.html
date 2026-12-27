@@ -134,9 +134,7 @@ description: "Discover the top 10 things to do in Samaná, Dominican Republic: w
         It is a great place to swim, relax, take photos, enjoy fresh seafood or
         combine with a whale watching or boat excursion.
       </p>
-{% if site.data.tour_availability.cayo_levantado == true %}
-      <a href="/cayo-levantado.html" class="text-link">Explore the Cayo Levantado Day Pass →</a>
-{% endif %}
+<a href="/cayo-levantado.html" class="text-link">Explore the Cayo Levantado Day Pass →{% unless site.data.tour_availability.cayo_levantado == true %} (Coming soon){% endunless %}</a>
     </div>
   </article>
 
@@ -184,11 +182,7 @@ description: "Discover the top 10 things to do in Samaná, Dominican Republic: w
         Snorkeling can be combined with boat tours, beach escapes or private
         family experiences.
       </p>
-      {% if site.data.tour_availability.treasure_hunt == true %}
-<a href="/treasure-hunt/" class="text-link">View Treasure Hunt &amp; Snorkeling →</a>
-{% else %}
-<p><strong>EcoSamana snorkeling tours are temporarily unavailable.</strong></p>
-{% endif %}
+      <a href="/treasure-hunt/" class="text-link">View Treasure Hunt &amp; Snorkeling →{% unless site.data.tour_availability.treasure_hunt == true %} (Coming soon){% endunless %}</a>
     </div>
   </article>
 

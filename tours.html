@@ -7,7 +7,7 @@ description: "Explore EcoSamana Adventures' guided excursions in Samaná, from w
 
 {% include weekly-departures.html %}
 
-<section class="container" aria-label="Available EcoSamana excursions">
+<section class="container" aria-label="EcoSamana excursions">
   <div class="card-grid compact mt-2">
     <div class="tour-card">
       <a href="{{ '/laguna-de-cristal/' | relative_url }}">
@@ -31,33 +31,30 @@ description: "Explore EcoSamana Adventures' guided excursions in Samaná, from w
         <p>Horseback riding, guided hiking and waterfall time.</p>
       </a>
     </div>
-{% if site.data.tour_availability.kayak == true %}
     <div class="tour-card">
       <a href="{{ '/kayak-los-haitises/' | relative_url }}">
         <img src="{{ '/assets/images/kayak-los-haitises.jpg' | relative_url }}" alt="Kayak Los Haitises" loading="lazy">
         <h3>Kayak Los Haitises</h3>
         <p>Paddle through mangrove channels and limestone landscapes.</p>
+        {% unless site.data.tour_availability.kayak == true %}<p><strong>Coming soon · Reservations paused</strong></p>{% endunless %}
       </a>
     </div>
-{% endif %}
-{% if site.data.tour_availability.treasure_hunt == true %}
     <div class="tour-card">
       <a href="{{ '/treasure-hunt/' | relative_url }}">
         <img src="{{ '/assets/images/sunkenPirateship2.jpg' | relative_url }}" alt="Treasure Hunt &amp; Snorkeling" loading="lazy">
         <h3>Treasure Hunt &amp; Snorkeling</h3>
         <p>Explore hidden coves and enjoy a family-friendly adventure.</p>
+        {% unless site.data.tour_availability.treasure_hunt == true %}<p><strong>Coming soon · Reservations paused</strong></p>{% endunless %}
       </a>
     </div>
-{% endif %}
-{% if site.data.tour_availability.cayo_levantado == true %}
     <div class="tour-card">
       <a href="{{ '/cayo-levantado.html' | relative_url }}">
         <img src="{{ '/assets/images/cayo-levantado-beach.jpg' | relative_url }}" alt="Cayo Levantado Day Pass" loading="lazy">
         <h3>Cayo Levantado Day Pass</h3>
         <p>An island escape in Samaná Bay.</p>
+        {% unless site.data.tour_availability.cayo_levantado == true %}<p><strong>Coming soon · Reservations paused</strong></p>{% endunless %}
       </a>
     </div>
-{% endif %}
     <div class="tour-card">
       <a href="{{ '/whale-watching/' | relative_url }}">
         <img src="{{ '/assets/images/whalesplash.jpg' | relative_url }}" alt="Whale Watching" loading="lazy">

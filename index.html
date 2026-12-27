@@ -137,22 +137,14 @@ description: "EcoSamana Adventures offers whale watching, El Limón waterfall to
       </a>
     </div>
 
-{% if site.data.tour_availability.cayo_levantado == true %}
-   <section class="tour-preview">
-
-<h2>Cayo Levantado Day Pass</h2>
-
-<p>
-Discover the famous Bacardi Island in Samana Bay. White sand beaches,
-turquoise water and a relaxing Caribbean escape.
-</p>
-
-<a href="/cayo-levantado.html" class="btn">
-View Tour
-</a>
-
-</section>
-{% endif %}
+    <div class="tour-card">
+      <a href="{{ '/cayo-levantado.html' | relative_url }}">
+        <img src="{{ '/assets/images/cayo-levantado-beach.jpg' | relative_url }}" alt="Cayo Levantado Day Pass" loading="lazy">
+        <h3>Cayo Levantado Day Pass</h3>
+        <p>White sand beaches, turquoise waters and a relaxing Caribbean escape.</p>
+        {% unless site.data.tour_availability.cayo_levantado == true %}<p><strong>Coming soon · Reservations paused</strong></p>{% endunless %}
+      </a>
+    </div>
     
     <div class="tour-card">
       <a href="{{ '/laguna-de-cristal/' | relative_url }}">
@@ -173,15 +165,14 @@ View Tour
     </div>
 
     <!-- Treasure Hunt -->
-{% if site.data.tour_availability.treasure_hunt == true %}
     <div class="tour-card">
       <a href="{{ '/treasure-hunt/' | relative_url }}">
         <img src="{{ '/assets/images/sunkenPirateship2.jpg' | relative_url }}" alt="Treasure Hunt Tour">
         <h3>Treasure Hunt &amp; Snorkeling</h3>
         <p>Family-friendly snorkeling and beach treasure adventure.</p>
+        {% unless site.data.tour_availability.treasure_hunt == true %}<p><strong>Coming soon · Reservations paused</strong></p>{% endunless %}
       </a>
     </div>
-{% endif %}
 
     <!-- Eco-Buggies -->
     <div class="tour-card">
