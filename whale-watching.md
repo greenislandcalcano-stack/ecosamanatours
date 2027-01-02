@@ -19,7 +19,7 @@ image: /assets/images/whale-hero.jpg
 
     <div class="hero-meta">
       <span>📅 Season: January–March</span>
-      <span>⏱ Duration: 3–4 hours</span>
+      <span>⏱ Shared: 3–4 hours · Private charter: full day</span>
       <span>👨‍👩‍👧 Family-friendly</span>
     </div>
 
@@ -116,7 +116,7 @@ image: /assets/images/whale-hero.jpg
         <h3>Key Info</h3>
         <ul>
           <li><strong>Season:</strong> January–March</li>
-          <li><strong>Duration:</strong> 3–4 hours</li>
+          <li><strong>Duration:</strong> Shared tour: 3–4 hours; private charter: full day.</li>
           <li><strong>Departure:</strong> Samaná pier</li>
           <li><strong>Activity level:</strong> Easy</li>
         </ul>
@@ -162,16 +162,20 @@ image: /assets/images/whale-hero.jpg
 
       <div class="price-box price-box--highlight">
         <span class="price-badge">Most Popular</span>
-        <h3>Private Family Tour</h3>
+        <h3>Private Full-Day Charter</h3>
         <div class="price">
-          From US$ 450 <span>/ boat</span>
+          US$ 650 <span>/ boat, per day</span>
         </div>
-        <p>Perfect for families or friends who prefer a boat just for their group.</p>
+        <p>Enjoy an exclusive boat for your own group for the day. The US$650 charter rate is for the entire boat, not per person.</p>
         <ul>
-          <li>Up to 8–10 people</li>
-          <li>Flexible departure time</li>
-          <li>More time with your guide</li>
+          <li>Lunch included for up to 4 guests</li>
+          <li>From the fifth guest onward: US$10 per additional guest for lunch</li>
+          <li>No additional charter charge per person within the confirmed boat capacity</li>
+          <li>Up to 8–10 guests, depending on the vessel and confirmed capacity</li>
+          <li>Flexible itinerary and departure time, subject to availability, sea conditions and whale watching regulations</li>
         </ul>
+        <p><strong>Example:</strong> 6 guests with lunch = US$670 total.</p>
+        <a class="btn" href="https://wa.me/15046572553?text=Hi%21%20I%27d%20like%20to%20reserve%20the%20US%24650%20Private%20Full-Day%20Whale%20Watching%20Charter.">Request Private Charter</a>
       </div>
 
       <div class="price-box">
@@ -190,7 +194,7 @@ image: /assets/images/whale-hero.jpg
 
     <p class="price-note">
       <em>
-        Final price depends on group size, departure time, and any extra services requested.
+        The private full-day charter has a fixed US$650 boat rate, plus US$10 for lunch for each guest beyond four. Optional extras are quoted separately. Shared and group options are subject to confirmation.
         Contact us for a tailored quote.
       </em>
     </p>
